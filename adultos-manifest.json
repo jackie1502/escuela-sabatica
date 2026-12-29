@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 1,
+  "quarters": [
+    {
+      "endDate": "2027-03-26",
+      "id": "2027-Q1",
+      "quarter": 1,
+      "schemaVersion": 1,
+      "startDate": "2026-12-26",
+      "urls": {
+        "en": "https://raw.githubusercontent.com/jackie1502/escuela-sabatica-content/main/android/adultos/2027-T1/quarterly.en.json",
+        "es": "https://raw.githubusercontent.com/jackie1502/escuela-sabatica-content/main/android/adultos/2027-T1/quarterly.json"
+      },
+      "version": 2,
+      "year": 2027
+    }
+  ],
+  "segment": "adultos",
+  "updatedAt": "2026-12-29T00:00:00Z"
+}
